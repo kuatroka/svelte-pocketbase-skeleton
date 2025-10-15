@@ -23,11 +23,5 @@
 		"typescript": "^5.9.3",
 		"vite": "^7.1.5"
 	},
-       	"overrides": {
-		"@sveltejs/kit": {
-			"cookie": "1.0.0",
-			"@types/cookie": "1.0.0"
-		}
-	},
 	"type": "module"
 }

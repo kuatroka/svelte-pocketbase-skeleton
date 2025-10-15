@@ -1,10 +1,10 @@
 package migrations
 
 import (
-	"github.com/pocketbase/dbx"
+	"github.com/pocketbase/pocketbase/core"
 	m "github.com/pocketbase/pocketbase/migrations"
 )
 
 func init() {
-	m.Register(func(db dbx.Builder) error { return nil }, nil)
+	m.Register(func(app core.App) error { return nil }, nil)
 }

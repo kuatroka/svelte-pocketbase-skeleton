@@ -1,4 +1,4 @@
-<script async>
+<script>
   import {guard} from "$lib/guard.js"
   guard()
 </script>
